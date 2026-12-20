@@ -1,0 +1,6 @@
+{
+  "name": "Eco Quest: Restore the Lost Island",
+  "description": "A playable 3D first-person tropical island-cleaning simulator with an industrial vacuum, thousands of instanced waste items, upgrades, recycling, and dynamic island events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
