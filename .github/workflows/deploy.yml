@@ -32,7 +32,7 @@ jobs:
 
       - name: Build production bundle
         env:
-          VITE_BASE_PATH: /EcoQuest/
+          VITE_BASE_PATH: /Eco-Quest/
         run: npm run build:gh-pages
 
       - name: Configure GitHub Pages
